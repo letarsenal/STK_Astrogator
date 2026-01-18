@@ -1,0 +1,571 @@
+Astrogator Log File; DriverMCS: Mission_Control_Sequence
+-------------------------------------------------------------
+
+
+----------------------------------------------
+Begin targeter profile Target_Sequence.Differential_Corrector
+
+Initial control parameters:
+
+Unscaled Controls:
+Name                                                                Current Value         Last Update     Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1500000.000000000000 sec  0.000000000000 sec   0.000000000000 sec
+
+
+Homotopy step   1 of   1
+
+Intermediate Goals Desired:
+Propagate1 : Altitude_Of_Apoapsis  1000.000000000000 km
+Propagate1 : Eccentricity             0.000000000000   
+
+
+
+---Running one step of the differential corrector...
+
+-------------------------------------------------------------
+Iteration =   1
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired          Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1035.854871351338 km  1000.000000000000 km  35.854871351338 km  0.100000000000 km
+Propagate1 : Eccentricity             0.002880870435        0.000000000000      0.002880870435     0.050000000000   
+
+
+
+Performing one Newton-Raphson Step...
+
+Perturbation evaluation +1
+Controls:
+Name                                                                        Value          Perturbation     Scaled Perturbation
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1500600.000000000000 sec  600.000000000000 sec      0.000400000000
+
+Constraints:
+Name                                           Value             Change          Scaled Change
+Propagate1 : Altitude_Of_Apoapsis  1036.575029596843 km  0.720158245505 km   0.000720158245505
+Propagate1 : Eccentricity             0.001814605042    -0.001066265392      -0.00106626539231
+
+
+Partial derivative matrix (scaled) :
+
+        1.80039561376       -2.66566348079
+
+Newton Step Done...
+
+DC proposed step:
+Name                                                                 Scaled           Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.005496520612 -8244.780918630806 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled           Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.005496520612 -8244.780918630806 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value            Last Update       Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1491755.219081369229 sec -8244.780918630806 sec -8244.780918630806 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired          Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1030.036425326686 km  1000.000000000000 km  30.036425326685 km  0.100000000000 km
+Propagate1 : Eccentricity             0.003218406883        0.000000000000      0.003218406883     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =   2
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired          Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1030.036425326686 km  1000.000000000000 km  30.036425326685 km  0.100000000000 km
+Propagate1 : Eccentricity             0.003218406883        0.000000000000      0.003218406883     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+        1.05856894478     -0.0614091116993
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled            Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.028103605238 -42155.407856578429 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled            Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.024000000000 -36000.000000000000 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value             Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1455755.219081369229 sec -36000.000000000000 sec -44244.780918630808 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired          Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1014.706916148323 km  1000.000000000000 km  14.706916148323 km  0.100000000000 km
+Propagate1 : Eccentricity             0.002459405607        0.000000000000      0.002459405607     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =   3
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired          Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1014.706916148323 km  1000.000000000000 km  14.706916148323 km  0.100000000000 km
+Propagate1 : Eccentricity             0.002459405607        0.000000000000      0.002459405607     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+       0.638729549098      0.0316250531601
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled            Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.023159135156 -34738.702734114951 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled            Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.023159135156 -34738.702734114951 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value             Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1421016.516347254161 sec -34738.702734114951 sec -78983.483652745752 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1005.728527049687 km  1000.000000000000 km  5.728527049687 km  0.100000000000 km
+Propagate1 : Eccentricity             0.003658422122        0.000000000000     0.003658422122     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =   4
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1005.728527049687 km  1000.000000000000 km  5.728527049687 km  0.100000000000 km
+Propagate1 : Eccentricity             0.003658422122        0.000000000000     0.003658422122     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+       0.387682399974      -0.051772940007
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled            Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.013279300135 -19918.950202255037 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled            Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.013279300135 -19918.950202255037 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value             Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1401097.566144999117 sec -19918.950202255037 sec -98902.433855000796 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1000.925310450701 km  1000.000000000000 km  0.925310450701 km  0.100000000000 km
+Propagate1 : Eccentricity             0.001770364656        0.000000000000     0.001770364656     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =   5
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1000.925310450701 km  1000.000000000000 km  0.925310450701 km  0.100000000000 km
+Propagate1 : Eccentricity             0.001770364656        0.000000000000     0.001770364656     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+       0.361707059123       0.142180494971
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled           Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.003882245394 -5823.368090794975 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled           Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.003882245394 -5823.368090794975 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value            Last Update         Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1395274.198054204229 sec -5823.368090794975 sec -104725.801945795771 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  991.899653149739 km  1000.000000000000 km -8.100346850261 km  0.100000000000 km
+Propagate1 : Eccentricity            0.002290669073        0.000000000000     0.002290669073     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =   6
+Unscaled Intermediate Constraints:
+Name                                  Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  991.899653149739 km  1000.000000000000 km -8.100346850261 km  0.100000000000 km
+Propagate1 : Eccentricity            0.002290669073        0.000000000000     0.002290669073     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+        2.32485491907      -0.134021517011
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled           Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  0.003529308533  5293.962799218044 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled           Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  0.003529308533  5293.962799218044 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value            Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1400568.160853422247 sec  5293.962799218044 sec -99431.839146577724 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  998.344713003413 km  1000.000000000000 km -1.655286996587 km  0.100000000000 km
+Propagate1 : Eccentricity            0.002279434708        0.000000000000     0.002279434708     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =   7
+Unscaled Intermediate Constraints:
+Name                                  Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  998.344713003413 km  1000.000000000000 km -1.655286996587 km  0.100000000000 km
+Propagate1 : Eccentricity            0.002279434708        0.000000000000     0.002279434708     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+        1.82615370511     -0.0031831632353
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled           Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  0.000908606557  1362.909836002645 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled           Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  0.000908606557  1362.909836002645 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value            Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1401931.070689424872 sec  1362.909836002645 sec -98068.929310575084 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1002.567688670217 km  1000.000000000000 km  2.567688670217 km  0.100000000000 km
+Propagate1 : Eccentricity             0.002496142685        0.000000000000     0.002496142685     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =   8
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1002.567688670217 km  1000.000000000000 km  2.567688670217 km  0.100000000000 km
+Propagate1 : Eccentricity             0.002496142685        0.000000000000     0.002496142685     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+        4.64774949368       0.238505847333
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled          Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.000578495337 -867.743005347691 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled          Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.000578495337 -867.743005347691 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value           Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1401063.327684077201 sec -867.743005347691 sec -98936.672315922769 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1000.600595126048 km  1000.000000000000 km  0.600595126048 km  0.100000000000 km
+Propagate1 : Eccentricity             0.001758543493        0.000000000000     0.001758543493     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =   9
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1000.600595126048 km  1000.000000000000 km  0.600595126048 km  0.100000000000 km
+Propagate1 : Eccentricity             0.001758543493        0.000000000000     0.001758543493     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+        3.40036197131         1.2750304878
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled          Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.000324869884 -487.304825385647 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled          Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.000324869884 -487.304825385647 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value           Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1400576.022858691635 sec -487.304825385647 sec -99423.977141308424 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  998.350571208671 km  1000.000000000000 km -1.649428791329 km  0.100000000000 km
+Propagate1 : Eccentricity            0.002263547401        0.000000000000     0.002263547401     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =  10
+Unscaled Intermediate Constraints:
+Name                                  Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  998.350571208671 km  1000.000000000000 km -1.649428791329 km  0.100000000000 km
+Propagate1 : Eccentricity            0.002263547401        0.000000000000     0.002263547401     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+         6.9259233651       -1.55448052704
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled          Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  0.000296566635  444.849952595700 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled          Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  0.000296566635  444.849952595700 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value           Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1401020.872811287176 sec  444.849952595700 sec -98979.127188712722 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1000.219598734369 km  1000.000000000000 km  0.219598734369 km  0.100000000000 km
+Propagate1 : Eccentricity             0.001752361323        0.000000000000     0.001752361323     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =  11
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1000.219598734369 km  1000.000000000000 km  0.219598734369 km  0.100000000000 km
+Propagate1 : Eccentricity             0.001752361323        0.000000000000     0.001752361323     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+        6.30221779768       -1.72368034002
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled         Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  0.000038336593  57.504889669929 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  0.000038336593  57.504889669929 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value          Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1401078.377700957237 sec  57.504889669929 sec -98921.622299042792 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1000.741702811532 km  1000.000000000000 km  0.741702811532 km  0.100000000000 km
+Propagate1 : Eccentricity             0.001763019446        0.000000000000     0.001763019446     0.050000000000   
+
+
+
+-------------------------------------------------------------
+Iteration =  12
+Unscaled Intermediate Constraints:
+Name                                   Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  1000.741702811532 km  1000.000000000000 km  0.741702811532 km  0.100000000000 km
+Propagate1 : Eccentricity             0.001763019446        0.000000000000     0.001763019446     0.050000000000   
+
+
+
+Updating partials with Secant method...
+
+Partial derivative matrix (scaled) :
+
+        13.6189482362       0.278014362823
+
+Secant Update Done...
+
+DC proposed step:
+Name                                                                 Scaled         Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.000057079942 -85.619912917847 sec
+
+
+Step with Max Step limits applied:
+Name                                                                 Scaled         Unscaled
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue -0.000057079942 -85.619912917847 sec
+
+
+Step final values:
+
+Unscaled Controls:
+Name                                                                Current Value          Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1400992.757788039278 sec -85.619912917847 sec -99007.242211960634 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  999.983825908736 km  1000.000000000000 km -0.016174091264 km  0.100000000000 km
+Propagate1 : Eccentricity            0.001753770616        0.000000000000     0.001753770616     0.050000000000   
+
+
+
+--------------------------------------------------------
+
+<<< Targeting Finished >>>
+    [Goals met]
+
+
+--------------------------------------------------------
+
+---Done. (running one step of the differential corrector.)
+
+Params from single diff corr
+
+Unscaled Controls:
+Name                                                                Current Value          Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1400992.757788039278 sec -85.619912917847 sec -99007.242211960634 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  999.983825908736 km  1000.000000000000 km -0.016174091264 km  0.100000000000 km
+Propagate1 : Eccentricity            0.001753770616        0.000000000000     0.001753770616     0.050000000000   
+
+
+
+----------------------------------------------
+Final Params from Homotopy Diff Corr
+
+Unscaled Controls:
+Name                                                                Current Value          Last Update        Total Correction
+Maneuver : FiniteMnvr.StoppingConditions.Duration.TripValue  1400992.757788039278 sec -85.619912917847 sec -99007.242211960634 sec
+
+
+Unscaled Intermediate Constraints:
+Name                                  Current Value               Desired         Difference          Tolerance
+Propagate1 : Altitude_Of_Apoapsis  999.983825908736 km  1000.000000000000 km -0.016174091264 km  0.100000000000 km
+Propagate1 : Eccentricity            0.001753770616        0.000000000000     0.001753770616     0.050000000000   
+
+
+
+----------------------------------------------
+
+*********** Done Targeting************************
+
+End targeter profile Target_Sequence.Differential_Corrector
